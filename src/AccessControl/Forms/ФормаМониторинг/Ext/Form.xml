@@ -204,19 +204,54 @@
 											<ShowTitle>false</ShowTitle>
 											<ExtendedTooltip name="ГруппаСтатусДеталиРасширеннаяПодсказка" id="25"/>
 											<ChildItems>
-												<LabelField name="НачалоСеанса" id="26">
-													<DataPath>НачалоСеанса</DataPath>
+												<UsualGroup name="ГруппаНачалоСеанса" id="81">
 													<Title>
 														<v8:item>
 															<v8:lang>ru</v8:lang>
-															<v8:content>Начало работы</v8:content>
+															<v8:content>Группа начало сеанса</v8:content>
 														</v8:item>
 													</Title>
-													<TitleFont ref="style:NormalTextFont" height="8" kind="StyleItem"/>
-													<Font ref="style:NormalTextFont" height="9" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem"/>
-													<ContextMenu name="НачалоСеансаКонтекстноеМеню" id="27"/>
-													<ExtendedTooltip name="НачалоСеансаРасширеннаяПодсказка" id="28"/>
-												</LabelField>
+													<Group>AlwaysHorizontal</Group>
+													<Representation>None</Representation>
+													<ShowTitle>false</ShowTitle>
+													<ExtendedTooltip name="ГруппаНачалоСеансаРасширеннаяПодсказка" id="82"/>
+													<ChildItems>
+														<LabelField name="НачалоСеанса" id="26">
+															<DataPath>НачалоСеанса</DataPath>
+															<Title>
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>Начало работы</v8:content>
+																</v8:item>
+															</Title>
+															<TitleFont ref="style:NormalTextFont" height="8" kind="StyleItem"/>
+															<Font ref="style:NormalTextFont" height="9" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem"/>
+															<ContextMenu name="НачалоСеансаКонтекстноеМеню" id="27"/>
+															<ExtendedTooltip name="НачалоСеансаРасширеннаяПодсказка" id="28"/>
+														</LabelField>
+														<LabelDecoration name="ДекорацияПодробно" id="83">
+															<Title formatted="false">
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>Подробно</v8:content>
+																</v8:item>
+															</Title>
+															<ToolTip>
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>Анализ работы пользователя за день</v8:content>
+																</v8:item>
+															</ToolTip>
+															<GroupVerticalAlign>Center</GroupVerticalAlign>
+															<Hyperlink>true</Hyperlink>
+															<ContextMenu name="ДекорацияПодробноКонтекстноеМеню" id="84"/>
+															<ExtendedTooltip name="ДекорацияПодробноРасширеннаяПодсказка" id="85"/>
+															<Events>
+																<Event name="Click">ДекорацияПодробноНажатие</Event>
+															</Events>
+														</LabelDecoration>
+													</ChildItems>
+												</UsualGroup>
 												<LabelField name="ИмяКомпьютера" id="29">
 													<DataPath>ИмяКомпьютера</DataPath>
 													<Title>

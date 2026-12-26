@@ -257,6 +257,7 @@
 			<Form>ФормаСправка</Form>
 			<Form>ФормаАнализНеиспользуемыхРолей</Form>
 			<Form>ФормаВыборКонфигурации</Form>
+			<Form>ФормаАнализРаботыПользователя</Form>
 		</ChildObjects>
 	</ExternalDataProcessor>
 </MetaDataObject>

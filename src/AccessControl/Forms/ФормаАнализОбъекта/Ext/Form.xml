@@ -240,14 +240,18 @@
 					<ExtendedTooltip name="ПроверкаПраваРасширеннаяПодсказка" id="29"/>
 					<Events>
 						<Event name="OnChange">ПроверкаПраваПриИзменении</Event>
+						<Event name="ChoiceProcessing">ПроверкаПраваОбработкаВыбора</Event>
 					</Events>
 				</InputField>
 			</ChildItems>
 		</UsualGroup>
 		<Table name="СписокОбъектов" id="1">
 			<Representation>List</Representation>
+			<ReadOnly>true</ReadOnly>
+			<ChangeRowSet>false</ChangeRowSet>
+			<ChangeRowOrder>false</ChangeRowOrder>
 			<HeightControlVariant>UseContentHeight</HeightControlVariant>
-			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<AutoInsertNewRow>false</AutoInsertNewRow>
 			<EnableStartDrag>true</EnableStartDrag>
 			<EnableDrag>true</EnableDrag>
 			<DataPath>СписокОбъектов</DataPath>
