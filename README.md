@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-<img src="https://img.shields.io/badge/KA_2.4%2F2.5_%7C_ERP_2.5_%7C_%D0%A3%D0%A2_11.4%2F11.5-Yellow?style=plastic&logo=adguard&logoColor=Yellow&label=tested&color=FFD700">
+<img src="https://img.shields.io/badge/KA_2.4%2F2.5_%7C_ERP_2.5_%7C_%D0%A3%D0%A2_11.4%2F11.5_%7C_%D0%94%D0%9E_3.0-Yellow?style=plastic&logo=adguard&logoColor=Yellow&label=tested&color=FFD700">
 </p>
 
 <p align="center">
