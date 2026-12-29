@@ -1150,6 +1150,7 @@
 											<DataPath>СтрокаПоиска</DataPath>
 											<TitleLocation>None</TitleLocation>
 											<ClearButton>true</ClearButton>
+											<EditTextUpdate>DontUse</EditTextUpdate>
 											<Font ref="style:NormalTextFont" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem" scale="100"/>
 											<InputHint>
 												<v8:item>
